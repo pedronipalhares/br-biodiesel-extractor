@@ -1,0 +1,25 @@
+{
+  "name": "Brazil · Biodiesel",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_biodiesel",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_BIODIESEL_CAPACITY.csv",
+          "BR_BIODIESEL_FEEDSTOCK.csv",
+          "BR_BIODIESEL_PRODUCTION.csv",
+          "BR_BIODIESEL_SALES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
